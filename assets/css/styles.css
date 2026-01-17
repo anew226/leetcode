@@ -1,0 +1,919 @@
+/* css custom properties (variables) */
+:root {
+    --body-color: white;
+
+    --header-bg-color: rgb(99, 53, 119); 
+    /* --header-bg-color: rgb(235, 232, 232);  */
+    /* --header-bg-color: rgb(0, 78, 72);  */
+    /* --header-bg-color: rgb(88, 50, 104); */
+    /* --header-bg-color: rgb(56, 0, 78); */
+
+    --header-img-bg-color: aliceblue;
+    --header-img-bg-color-hover: white;
+    --header-anchor-tags-color: black;
+    /* --nav-bg-color: rgb(199, 255, 177); */
+    /* --nav-bg-color: rgb(207, 177, 255); */
+    --nav-bg-color: rgb(221, 200, 255);
+
+    --text-shadow-dark: black;
+    /* --accent-color: blueviolet; */
+    /* --accent-color: rgb(59, 4, 121); */
+    --accent-color: rgb(49, 1, 153);
+    --box-shadow-light: white;
+    --box-shadow-medium: rgb(200, 200, 200);
+
+    --blockquote-bg-color: rgb(243, 243, 243);
+    --blockquote-box-shadow: rgb(200, 200, 200);
+
+    /* --class-custom-options-bg-color: rgba(67, 6, 102, 0.918); */
+    --class-custom-options-bg-color: rgba(51, 6, 102, 0.918);
+
+    --section-button-hover-box-shadow: black;
+    --section-button-hover-color: white;
+
+    --section-bg-color: white;
+    --section-color: rgb(87, 86, 86);
+    --section-h3-color: linear-gradient(rgb(251, 251, 251), rgb(251, 251, 251), rgb(251, 251, 251), rgba(49, 1, 153, 0.698));
+    /* --section-h3-color: linear-gradient(rgb(251, 251, 251), rgb(251, 251, 251), rgb(251, 251, 251), rgba(137, 43, 226, 0.698)); */
+    --section-article-bg-color: rgb(251, 251, 251);
+
+    --aside-bg-color: #efdcff;
+
+    --highlight-bg-color: rgb(241, 255, 44);
+    /* --highlight-bg-color: rgb(203, 148, 255); */
+
+    --tbody-tr-color1: #e6c7ff;
+    --tbody-tr-color2: #ffffff;
+    --td-hover-bg-color: grey;
+    --td-hover-color: white;
+    --td-hover-anchorTag-color: rgb(254, 168, 251);;
+}
+/* css custom properties (variables) end*/
+
+body {
+    /* background-color: rgb(58, 58, 58);  */
+    color: var(--body-color);
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 1.2em;
+    /* get rid of padding and margin of browser */ 
+
+    /* fix: make margins for articles margin: 0 auto */
+    /* keep header width at 100% */
+    /* add border all content for larger screen sizes */
+    margin: 0 auto;
+    padding: 0;
+
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    /* max-width: 1400px; */
+}
+
+a {
+    color: var(--accent-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+article h5 { 
+    /* margin: 20px 30px 10px 30px;  */
+    margin: 20px 0 10px 0; 
+    font-size: 2rem;
+} 
+
+section h6 {
+    /* margin: 30px 30px 10px 30px; */
+    margin: 46px 0 10px 0;
+    font-size: 1.7rem; 
+}
+
+article ul, aside ul, article ol, aside ol {  
+    margin: 0 0 20px 20px;
+}  
+
+/* puts a little extra space between li tags */
+article ul li, aside ul li, article ol li, aside ol li {
+    margin: 4px 20px 4px 0;
+}  
+
+/* nicely lines up nested ul tags with previous line */
+article li ul, aside li ul, article li ol, aside li ol {
+    margin-left: -18px;
+}
+
+aside > h5:first-of-type, aside > h6:first-of-type {
+    padding-top: 35px;
+}
+
+/* does not work */
+/* li[img] {
+    list-style-type: none; 
+} */
+
+/* article ul, aside ul {  
+    margin: 0 0 20px 20px;
+} */  
+
+aside {
+    background-color: var(--aside-bg-color);
+    border: 1px solid var(--accent-color);
+    border-radius: 6px;
+    box-shadow: var(--box-shadow-medium) 2px 2px 2px;
+    margin: 20px 0;
+    padding: 0 10px; 
+    /* padding: 0 10px 20px 10px; */
+}
+
+blockquote {
+    background-color: var(--blockquote-bg-color);
+    border-left: 5px solid grey;
+    border-radius: 4px;
+    box-shadow: var(--blockquote-box-shadow) 0 0 2px;
+    margin: 5px 40px 28px 40px;
+    padding: 8px;
+}
+
+blockquote > h5:first-of-type {
+    padding-top: 35px;
+}
+
+li {
+    font-size: 1.2rem;
+}
+
+header {
+    background-color: var(--header-bg-color);
+    margin-bottom: 55px;
+    padding: 20px;
+    width: 100%;
+}
+
+figure {
+    /* display: flexbox; */
+    /* flex-wrap: wrap; */
+    margin: 0 0 20px 0;
+}
+
+figure:nth-last-of-type(1) {
+    margin: 0;
+}
+
+figcaption {
+    margin-left: 30px;
+    /* display: block; */
+    /* position: relative; */
+    /* top: 50px; */
+    /* margin: 0 auto;  */
+}
+
+img {
+    margin: 10px 30px 0 30px;
+    max-width: 94%;
+    box-shadow: 0 0 4px lightgrey,
+                2px 2px 5px black;
+}
+
+img[class="play-youtube-video"] {
+    margin: 0;
+    max-width: 100%;
+}
+
+nav {
+    z-index: 3;
+    /* width: 100%; */
+}
+
+nav ul {
+    margin: 0 0 0 25px;
+    padding: 0;
+    list-style-type: none;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+video {
+    border: 1px solid grey;
+    border-radius: 3px;
+    box-shadow: var(--box-shadow-medium) 0 0 4px; 
+    display: block;
+    /* margin: 20px 0 20px 30px;  */
+    margin: 10px 0; 
+    width: 60%; 
+}
+
+header nav {
+    /* background-color: rgb(255, 242, 247); */
+    background-color: var(--nav-bg-color);
+    position: fixed;
+    top: 0;
+    right: -10px;
+    /* box-shadow: rgb(221, 221, 221) 0 1px 5px; */
+    box-shadow: var(--box-shadow-medium) 0 1px 5px;
+    padding: 5px 10px;
+    width: 100%;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+}
+
+header a { 
+    margin: 0 auto;
+    /* color: var(--header-anchor-tags-color); */
+    /* font-size: 1.2rem; */
+    /* font-weight: normal; */
+    /* text-decoration: none; */
+    /* text-transform: uppercase; */
+    /* margin-top: 40px; */
+    /* margin-top: 0px; */
+} 
+
+header a:hover {
+    /* text-shadow: rgb(96, 187, 61) 0 0 13px; */
+    /* text-decoration: underline; */
+}
+
+header h1 {
+    /* display: block;  */
+    font-size: 6rem;
+    text-align: center; 
+    margin-bottom: 0;
+    text-shadow: var(--text-shadow-dark) 0 0 2px;
+}
+
+header h2 {
+    /* display: block; */
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 0;
+    text-shadow: var(--text-shadow-dark) 0 0 2px;
+}
+
+header p {
+    text-align: center;
+    text-shadow: var(--text-shadow-dark) 0 0 2px;
+    font-size: 1.2rem;
+}
+
+#svg_background {
+    fill: #87D1F6; 
+    transition: fill, .7s ease;
+}
+
+header svg:hover {
+    cursor: pointer;
+}
+
+header svg:hover #svg_background {
+    /* fill: #DDF4FF; */
+    fill: #FDFFDD;
+}
+
+section {
+    color: var(--section-color);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+section h4 {
+    font-size: 2.3rem;
+    margin: 0;
+    padding-top: 70px;
+    margin-top: -35px;
+}
+
+#index h4 {
+    padding-top: 20px; 
+    margin: 0 30px; 
+    padding-left: 20px;
+}
+
+#index h3, #about h3 {
+    background: none;
+    padding-left: 80px;
+}
+
+section h5 {
+    padding-top: 65px;
+    margin-top: -20px;
+}
+
+.paddingMarginTop {
+    padding-top: 65px;
+    margin-top: -20px;
+}
+
+section article {
+    border-radius: 15px;
+    display: none;   
+    padding: 30px 30px; 
+    margin: 20px 5%;
+}
+
+section article:last-of-type {
+    margin-bottom: 25px; 
+}
+
+section p {
+    font-size: 1.2rem;
+    /* margin: 10px 30px; */
+    margin: 10px 0; 
+    line-height: 25px;
+}
+
+aside p:last-of-type {
+    margin-bottom: 10px;
+}
+
+section article ul a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section article ul a:visited {
+    color: var(--accent-color);
+}
+
+section article ul a:hover {
+    text-decoration: underline;
+}
+
+section button {
+    background-color: inherit;
+    border: 2px solid var(--accent-color);
+    color: var(--accent-color);
+    font-family: inherit; /* For all browsers */
+    /* font-size: 100%; For all browsers */
+    font-size: 1.2rem;
+    font-weight: bold;
+    line-height: 1.15; /* For all browsers */
+    margin: 0; /* Firefox and Safari have margin */
+    margin-left: 4px; 
+    overflow: visible; /* Edge hides overflow */
+    text-transform: none; /* Firefox inherits text-transform */
+    -webkit-appearance: button; /* Safari otherwise prevents some styles */
+}
+
+section button:hover {
+    background-color: var(--accent-color);
+    box-shadow: var(--section-button-hover-box-shadow) 0 0 3px;
+    color: var(--section-button-hover-color);
+    cursor: pointer;
+}
+
+section button:active {
+    border: 1px solid var(--accent-color);
+    box-shadow: var(--section-button-hover-box-shadow) 0 0 5px;
+    /* font-size: 97%; For all browsers */
+    font-size: 1.15rem;
+    margin: 1px 5px 2px 5px;
+}
+/* styling for <pre><code class="cli"> */
+.cli {
+    background-color: #272822;
+    color: #f8f8f2;
+    display: block;
+    padding: 1em;
+    margin: 0.5em 0;
+    overflow: auto;
+    border-radius: 0.3em;
+    font-size: 1em;
+    font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+}
+
+.cli a {
+    color: lightblue;
+}
+
+.cli a:hover {
+    color: yellow;
+}
+
+/* end of styling for <pre><code class="cli"> */
+
+/* dropdown menu */
+/* https://andrejgajdos.com/custom-select-dropdown/ */
+.select-wrapper {
+    position: relative;
+    user-select: none;
+    width: 100%;
+}
+
+.select {
+    position: relative;
+    display: flex;
+    /* flex-direction: column; */
+
+    /* border-width: 0 2px 0 2px; */
+    /* border-style: solid; */
+    /* border-color: #394a6d; */
+}
+
+.select__trigger {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* padding: 0 22px; */
+    font-size: 1.2rem;
+    /* font-weight: bold; */
+    /* font-size: 20px; */
+    /* font-weight: 300; */
+    /* color: #3b3b3b; */
+    /* height: 60px; */
+    line-height: 30px;
+    /* background: #ffffff; */
+    cursor: pointer;
+    /* border-width: 2px 0 2px 0; */
+    /* border-style: solid; */
+    /* border-color: #394a6d; */
+    text-transform: uppercase;
+    color: var(--accent-color);
+}
+
+#navSelectTrigger {
+    color: black;
+}
+
+.select__trigger:hover {
+    /* text-shadow: white 0 0 0.2px; */
+    /* text-shadow: rgb(96, 187, 61) 0 0 13px; */
+    text-decoration: underline;
+}
+
+.custom-options {
+    position: absolute;
+    display: block;
+    top: 100%;
+    left: 0;
+    /* right: 0; */
+    /* border: 2px solid #394a6d; */
+    /* border-top: 0; */
+    /* color: white; */
+    background: var(--class-custom-options-bg-color);
+
+
+    /* background-color: rgb(141, 117, 133); */
+    /* background: rgba(79, 0, 143, 0.918); */
+    /* background: rgba(93, 4, 128, 0.918); */
+    /* background: rgba(103, 0, 143, 0.918); */
+    transition: all 0.5s;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 2;
+    width: 600px;
+    max-height: 400px;
+    overflow-y: auto;
+    border-radius: 5px;
+    box-shadow: white 0 0 3px;
+}
+
+.custom-options a {
+    color: white;
+    text-transform: none;
+}
+
+.select.open .custom-options {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+}
+
+.custom-option {
+    /* color: white; */
+    position: relative;
+    display: block;
+    padding: 0 22px 0 22px;
+    font-size: 20px;
+    /* font-weight: 300; */
+    /* color: #3b3b3b; */
+    line-height: 30px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.custom-option:hover {
+    cursor: pointer;
+    /* background-color: #b2b2b2; */
+}
+
+.custom-option.selected {
+    color: white;
+    /* background-color: #305c91; */
+}
+
+/* arrow */
+
+.arrow {
+    position: relative;
+    height: 8px;
+    width: 8px;
+}
+
+.arrow::before, .arrow::after {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    width: 0.15rem;
+    height: 100%;
+    transition: all 0.5s;
+}
+.arrow::before {
+    left: 10px;
+    transform: rotate(45deg);
+    background-color: black;
+}
+.arrow::after {
+    left: 14px;
+    transform: rotate(-45deg);
+    background-color: black;
+}
+.open .arrow::before {
+    left: 10px;
+    transform: rotate(-45deg);
+}
+.open .arrow::after {
+    left: 14px;
+    transform: rotate(45deg);
+}
+/* dropdown menu end */
+/* ***************** */
+
+
+/**********************************/
+/* Styling for lazy load iframes */
+
+.videoContainer {
+    padding: 0;
+    /* margin: 10px 0 15px 30px; */
+    margin: 10px 0;
+    background-color: black;
+    border: 1px solid black;
+    box-shadow: 2px 2px 3px grey;
+    width: 60%;
+}
+
+.iframe-container {
+    overflow: hidden;
+    /* 16:9 aspect ratio */
+    padding-top: 56.25%;
+    position: relative;
+}
+
+.iframe-container iframe {
+    border: 0;
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+img[class="play-youtube-video"] {
+    width: 100%;
+}
+
+img[class="play-youtube-video"]:hover {
+    cursor: pointer;
+}
+
+/* Styling for lazy load iframes end */
+/**********************************/
+
+#index ul {
+    list-style-type: none;
+    margin: 0 25px 50px 25px; 
+}
+
+#index a {
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+#index a:hover {
+    text-decoration: underline;
+}
+
+#index h4 a {
+  color: var(--accent-color);
+  font-size: 2.3rem;
+}
+
+/* Styling footer */
+footer { 
+    /* background-color: black; */
+    margin: 0 -60px; 
+} 
+/* Styling footer end */
+
+/* utility classes */
+.mt-3 {
+    margin-top: 20px;
+}
+
+.pt-3 {
+    padding-top: 20px;
+} 
+
+a[href*="assets"] button {
+    display: block;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+a[href*="assets"]:hover {
+    text-decoration: none;
+}
+
+/* .block { */
+    /* display: block; */
+    /* margin-bottom: 20px; */
+/* } */
+
+.highlight {
+    background-color: var(--highlight-bg-color);
+}
+/* utility classes end */
+
+
+/* styling tables */
+/* spacing */
+table {
+    table-layout: fixed;
+    /* width: 60%; */
+    border-collapse: collapse;
+    border: 1px solid var(--accent-color);
+    margin: 25px auto;
+    
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    width: 100%;
+}
+
+table ul {
+    text-align: left;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.flexItem {
+    display: inline;
+}
+
+#sublimeShortcuts {
+    width: 70%;
+}
+/* styling tables end */
+
+/* page responsiveness */
+@media screen and (max-width: 1200px) {
+    img {
+        max-width: 90%;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    video {
+        width: 80%; 
+    }
+
+    th[scope="col"] {
+        font-size: 1.1rem;
+    }
+
+    tr {
+        font-size: 0.85rem;
+    }
+
+    #sublimeShortcuts {
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    article ul, aside ul, article ol, aside ol {  
+        padding-left: 16px;
+        margin: 0 0 4px 4px;
+    }  
+
+    /* nicely lines up nested ul tags with previous line */
+    article li ul, aside li ul, article li ol, aside li ol {
+        margin-left: 0;
+    }
+
+    blockquote {
+        margin: 5px 10px 28px 7px;
+    }
+
+    section article {
+        padding: 30px 8px; 
+        margin: 20px 5px;
+    }
+
+    section button {
+        font-size: 1rem;
+    }
+
+    section button:active {
+        font-size: 0.97rem;
+    }
+
+    video {
+        width: 95%; 
+    }
+    
+    article h5 {
+        font-size: 1.5rem;
+    }
+
+    article h6 {
+        font-size: 1.4rem;
+    }
+
+    section h3 {
+        font-size: 2.0rem;
+        margin: 0 -6px;
+    }
+
+    section h4 {
+        font-size: 1.9rem;
+    }
+
+    th[scope="col"] {
+        font-size: 0.85rem;
+    }
+
+    #sublimeShortcuts {
+        width: 100%;
+    }
+
+    #index h3 {
+        padding-left: 40px;
+    }
+
+    #index h4 {
+        padding-left: 2px;
+    }
+
+    pre[class*="language-"] {
+        font-size: 0.7rem;
+    }
+
+    .cli {
+        font-size: 0.7rem;
+    }
+}
+/* page responsiveness end */
+
+/* thead th:nth-child(1) {
+    width: 140px;
+    min-width: 250px;
+} */
+
+/* thead th:nth-child(2) {
+    width: 75%;
+    min-width: 180px;
+} */
+
+/* thead th:nth-child(3) {
+    width: 15%;
+} */
+
+/* thead th:nth-child(4) {
+    width: 35%;
+} */
+
+th, td {
+    padding: 20px;
+}
+
+/* typography */
+/* html {
+    font-family: 'helvetica neue', helvetica, arial, sans-serif;
+} */
+
+thead th, tfoot th {
+    /* font-family: 'Rock Salt', cursive; */
+    font-size: 1.5rem;
+}
+
+th {
+    letter-spacing: 2px;
+}
+
+tbody th {
+    text-align: center;
+}
+
+td {
+    letter-spacing: 1px;
+}
+
+tbody td {
+    text-align: center;
+}
+
+tfoot th {
+    text-align: center;
+}
+
+/* graphics and colors */
+thead, tfoot {
+    /* background: url(leopardskin.jpg); */
+    color: white;
+    text-shadow: 0 0 1px var(--text-shadow-dark);
+}
+
+thead th, tfoot th, tfoot td {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.5));
+    border: 1px solid var(--accent-color);
+}
+
+/* zebra striping */
+tbody tr:nth-child(odd) {
+    background-color: var(--tbody-tr-color1);
+}
+
+tbody tr:nth-child(odd):hover {
+    background-color: var(--td-hover-bg-color);
+    color: var(--td-hover-color);
+}
+
+tbody tr:nth-child(odd):hover a {
+  color: var(--td-hover-anchorTag-color);
+}
+
+tbody tr:nth-child(odd):active {
+    background-color: var(--td-hover-bg-color);
+    color: var(--td-hover-color);
+}
+
+tbody tr:nth-child(odd):active a {
+  color: var(--td-hover-anchorTag-color);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--tbody-tr-color2);
+}
+
+tbody tr:nth-child(even):hover {
+    background-color: var(--td-hover-bg-color);
+    color: var(--td-hover-color);
+}
+
+tbody tr:nth-child(even):hover a {
+    color: var(--td-hover-anchorTag-color);
+}
+
+tbody tr:nth-child(even):active {
+    background-color: var(--td-hover-bg-color);
+    color: var(--td-hover-color);
+}
+
+tbody tr:nth-child(even):active a {
+  color: var(--td-hover-anchorTag-color);
+}
+
+/* tbody tr {
+    background-image: url(noise.png);
+} */
+
+table {
+    background-color: var(--tbody-tr-color1);
+}
+
+/* caption */
+caption {
+    border: var(--accent-color) 1px solid;
+    border-bottom: none;
+    /* font-family: 'Rock Salt', cursive; */
+    font-size: 2.6rem;
+    padding: 20px;
+    font-style: italic;
+    caption-side: top;
+    /* color: black; */
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* #SublimeKeyCombos {
+    width: 30px;
+} */
+
+/* styling tables end */
+

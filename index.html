@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!-- Default HTML 5 Boilerplate (Feb 2021) -->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets\css\lib\prism.css">
+  <link rel="stylesheet" href="assets\css\styles.css">
+  <link rel="shortcut icon" type="image\png" href="assets\images\favicon.svg" />
+  <title>Andrew's JavaScript LeetCode Solutions :-D</title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#">&#127968;</a></li>
+        <li>
+          <div class="select-wrapper">
+            <div class="select">
+              <div class="select__trigger" id="navSelectTrigger"><span>Problems</span>
+                <div class="arrow"></div>
+              </div>
+              <div class="custom-options">
+                <span class="custom-option selected"><a href="#q1_twoSum">1. Two Sum</a></span>
+                <span class="custom-option selected"><a href="#q2_addTwoNumbers">2. Add Two Numbers</a></span>
+                <span class="custom-option selected"><a href="#q3_longestSubstringWithoutRepeatingCharacters">3. Longest Substring w/o Repeating Characters</a></span>
+                <span class="custom-option selected"><a href="#q4_medianOfTwoSortedArrays">4. Median of Two Sorted Arrays</a></span>
+                <span class="custom-option selected"><a href="#q5_longestPalindromicSubstring">5. Longest Palindromic Substring</a></span>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="#index">Index</a></li> 
+        <li><a href="https://leetcode.com/problemset/" target="_blank" rel="noopener noreferrer">LeetCode</a></li> 
+      </ul>
+    </nav>
+    <h1>LeetCode Problems</h1>
+    <h2>My JavaScript Solutions</h2>
+    <a href="https://github.com/anew226" target="_blank" rel="noopener noreferrer">
+      <svg width="250" height="250" viewBox="0 0 1500 1500" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_105_386)"><rect id="svg_background" width="1500" height="1500" rx="750"/><path d="M395.5 1095.27C435 922.536 1058 945.036 1100.5 1095.27C1143 1245.5 1132.34 1364.55 1122 1536L373.001 1521C357.743 1314 356 1268 395.5 1095.27Z" fill="#6191A8" stroke="#6191A8" stroke-width="3" stroke-linejoin="round"/><rect x="677" y="830" width="146" height="147" fill="#DD9C74"/><path d="M677 847C730.95 863.119 762.553 866.073 823 848V917.5C759 923 742.5 919 677 899.5V847Z" fill="url(#paint0_linear_105_386)"/><path d="M754.211 1387.44C749.043 1387.44 743.947 1383.91 738.96 1377.14C733.985 1370.38 729.198 1360.51 724.63 1348.07C715.496 1323.19 707.284 1288.17 700.185 1247.63C686.017 1166.74 676.3 1063.98 672.524 976.346L826.002 976.347C826.127 1065.49 818.882 1168.25 806.21 1248.78C799.862 1289.12 792.156 1323.85 783.342 1348.49C778.933 1360.82 774.258 1370.59 769.356 1377.26C764.444 1383.96 759.381 1387.44 754.211 1387.44Z" fill="#DDD8AF" stroke="#447085"/><path d="M750.006 975.715L787.002 1350C772.002 1386.5 755.502 1425 718.002 1336L750.006 975.715Z" fill="#2A2634"/><path d="M674.001 972.5C685.461 1132.37 698.346 1232.27 744.5 1385L648.5 1284.5L684.5 1211L589.501 1126.5L656 972.5C677.013 958.382 677.777 961.591 674.001 972.5Z" fill="#447085"/><path d="M732.344 1371.41L737.756 1363.1L743.5 1373L750.5 1380.5L760 1390L763 1393L758.5 1400L732.344 1371.41Z" fill="#437186"/><path d="M827.001 975.5C815.542 1135.37 819.654 1228.27 773.501 1381L855.501 1282.5L816.501 1216L908.002 1113L842.502 975.5C828.384 962.646 823.235 963.979 827.001 975.5Z" fill="#447085"/><path d="M780.5 1358.89L782 1370.5L765.5 1397.5C765.5 1397.5 761.231 1409.05 760 1419.26V1449.13V1508.88H751.5V1450V1418L754.5 1406L758.5 1395L763 1386.5L769 1377L780.5 1358.89Z" fill="#437186"/><path d="M990 1170L1013.38 1497.75H966.617L990 1170Z" fill="url(#paint1_radial_105_386)"/><path d="M494 1199L517.383 1526.75H470.617L494 1199Z" fill="url(#paint2_radial_105_386)"/><path d="M774.292 1000C771.8 1011.1 761.29 1022.3 750.006 1024.29C739.006 1021.16 728.387 1009.99 725.721 1000C725.721 986.588 736.594 976.5 750.006 976.5C763.419 976.5 774.292 986.588 774.292 1000Z" fill="#2B2735"/><path d="M674 943C708.999 970 708.999 971.5 750.5 976.5C716.251 1000.33 697.281 1012.2 659.999 1030C662.374 995.512 665.063 976.4 674 943Z" fill="#F8F7D8"/><path d="M824.881 942.959C789.883 969.959 789.883 971.459 748.381 976.459C782.631 1000.29 803.218 1010.2 840.5 1028C837.489 994.836 833.894 976.209 824.881 942.959Z" fill="#F8F7D8"/><path d="M555.713 604.999C561.391 640.605 555.66 671.652 519.285 665.713C505.524 662.382 488.321 635.671 482.856 604.999C480.686 567.96 496.591 540.096 519.285 544.284C539.404 544.284 555.713 571.467 555.713 604.999Z" fill="url(#paint3_linear_105_386)"/><path d="M529.5 606.5C522.741 606.208 520.053 607.127 518.5 612C517.504 616.722 519.471 619.073 529.5 622.5C529.83 635.609 528.12 640.447 514 634.5" stroke="#BE8F7F" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M524.5 558.5C502.5 555.5 499.5 567 493.5 595" stroke="#BE8F7F" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M943.89 611.131C938.212 646.738 943.943 677.785 980.319 671.846C994.08 668.514 1011.28 641.804 1016.75 611.131C1018.92 574.093 1003.01 546.229 980.319 550.417C960.2 550.417 943.89 577.6 943.89 611.131Z" fill="url(#paint4_linear_105_386)"/><path d="M970.104 612.633C976.863 612.34 979.551 613.26 981.104 618.133C982.099 622.855 980.132 625.206 970.104 628.633C969.774 641.741 971.483 646.579 985.604 640.633" stroke="#BE8F7F" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M975.103 564.633C997.104 561.633 1000.1 573.133 1006.1 601.133" stroke="#BE8F7F" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="750.001" cy="580.714" rx="218.571" ry="303.571" fill="url(#paint5_linear_105_386)"/><path d="M616.434 386.429C582.118 414.813 539.545 453.688 531.434 552.5C499.807 511.73 516.293 457.628 531.434 362.143C549.522 299.032 563.696 266.795 616.434 228.571C674.463 180.809 759.689 195.584 920.005 228.571C933.521 197.165 943.402 184.368 968.577 180C980.022 313.885 990.533 397.957 968.577 556.429C959.886 484.635 950.599 454.937 920.005 435C820.618 456.047 758.637 474.834 713.577 435C669.079 389.009 646.387 372.481 616.434 386.429Z" fill="#986959" stroke="url(#paint6_linear_105_386)" stroke-linejoin="bevel"/><path d="M594.591 544.406C612.517 538.127 706.902 534.877 724.831 548.617C742.759 562.357 731.66 633.609 714.946 641.031C698.232 648.452 622.17 654.518 598.574 634.037C574.977 613.556 576.666 550.686 594.591 544.406Z" stroke="#493333" stroke-width="12" stroke-linejoin="round"/><path d="M916.479 544.42C898.647 538.125 804.75 534.867 786.914 548.641C769.078 562.415 780.832 635.218 797.46 642.658C814.087 650.098 889.043 654.803 912.517 634.271C935.991 613.74 934.312 550.715 916.479 544.42Z" stroke="#493333" stroke-width="12" stroke-linejoin="round"/><path d="M531.432 544.285L583 556.427M733 556.427C749.448 548.725 763.545 550.417 780 556.427M924 556.427H968.575" stroke="#493333" stroke-width="18" stroke-linejoin="bevel"/><rect x="652.855" y="568.572" width="48.5714" height="48.5714" rx="24.2857" fill="#88654E"/><rect x="805" y="569" width="48.5714" height="48.5714" rx="24.2857" fill="#88654E"/><path d="M750.002 617.142L792.066 708.214H771.034C771.034 708.214 760.502 714 750.001 714C739.5 714 728.97 708.214 728.97 708.214H707.938L750.002 617.142Z" fill="url(#paint7_linear_105_386)"/><path d="M781.493 313.971C688.168 327.116 635.816 332.287 542.175 327.223C541.726 314.636 574.784 259.783 574.466 267C574.149 274.217 774.996 320.514 781.493 313.971Z" fill="url(#paint8_linear_105_386)"/><path d="M689.281 738.572C741.33 762.204 768.792 763.066 810.71 738.572L798.567 775C764.216 802.881 743.95 802.008 701.424 775L689.281 738.572Z" fill="#D9D9D9"/><path d="M649.796 492.452C669.613 486.709 681.746 486.326 705.841 492.452C710.774 497.947 711.967 501.333 705.841 509C659.274 503.421 634.256 503.173 592 509L649.796 492.452Z" fill="#986959"/><path d="M859.204 492.452C839.387 486.709 827.254 486.326 803.159 492.452C798.226 497.947 797.033 501.333 803.159 509C849.726 503.421 874.744 503.173 917 509L859.204 492.452Z" fill="#986959"/><path d="M532.001 560C499.001 519 519.001 457 526.001 400C552.257 445.062 606.002 396 606.002 396C606.002 396 534.142 513.456 532.001 560Z" fill="#7D4E3E"/><path d="M820 456.5C864 451.5 926.246 425 935.5 450.5C944.754 476 967 527.9 963 529.5C959 531.1 940.788 444.61 876.5 462C750 486 725 479 673 399.5C713 424.5 701.184 470.002 820 456.5Z" fill="url(#paint9_linear_105_386)"/><path d="M841.5 436C911.5 425.561 934 403.5 962 450C990 496.5 968.5 561.5 968.5 561.5C968.5 561.5 950 427.959 885 445.5C758.5 469.5 732.25 472.5 671.5 396.5C745.742 428.77 723.227 453.638 841.5 436Z" fill="#7D4E3E"/></g><defs><linearGradient id="paint0_linear_105_386" x1="750" y1="847" x2="750" y2="919.76" gradientUnits="userSpaceOnUse"><stop stop-color="#C18058"/><stop offset="1" stop-color="#D29169"/></linearGradient><radialGradient id="paint1_radial_105_386" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 1388.5) rotate(90) scale(218.5 27)"><stop stop-color="#437186"/><stop offset="1" stop-color="#568499"/></radialGradient><radialGradient id="paint2_radial_105_386" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(494 1417.5) rotate(90) scale(218.5 27)"><stop stop-color="#437186"/><stop offset="1" stop-color="#568499"/></radialGradient><linearGradient id="paint3_linear_105_386" x1="519.286" y1="544.285" x2="519.286" y2="665.713" gradientUnits="userSpaceOnUse"><stop stop-color="#F0B289"/><stop offset="1" stop-color="#D79970"/></linearGradient><linearGradient id="paint4_linear_105_386" x1="980.318" y1="550.417" x2="980.318" y2="671.846" gradientUnits="userSpaceOnUse"><stop stop-color="#F0B289"/><stop offset="1" stop-color="#D79970"/></linearGradient><linearGradient id="paint5_linear_105_386" x1="873.757" y1="349.604" x2="407.244" y2="862.539" gradientUnits="userSpaceOnUse"><stop offset="0.641949" stop-color="#F0B289"/><stop offset="0.826351" stop-color="#B87A51"/></linearGradient><linearGradient id="paint6_linear_105_386" x1="752.684" y1="180" x2="749.989" y2="1066.43" gradientUnits="userSpaceOnUse"><stop offset="0.132795" stop-color="#986959"/><stop offset="1" stop-color="#7E4F3F"/></linearGradient><linearGradient id="paint7_linear_105_386" x1="750.001" y1="617.142" x2="750.001" y2="738.571" gradientUnits="userSpaceOnUse"><stop offset="0.266524" stop-color="#F0B289"/><stop offset="1" stop-color="#C08044"/></linearGradient><linearGradient id="paint8_linear_105_386" x1="667.098" y1="270.236" x2="665.375" y2="331.721" gradientUnits="userSpaceOnUse"><stop stop-color="#986959"/><stop offset="1" stop-color="#CCCCCC"/></linearGradient><linearGradient id="paint9_linear_105_386" x1="818.238" y1="399.5" x2="818.238" y2="529.522" gradientUnits="userSpaceOnUse"><stop offset="0.452625" stop-color="#C18058"/><stop offset="0.751687" stop-color="#E9A880"/></linearGradient><clipPath id="clip0_105_386"><rect width="1500" height="1500" rx="750" fill="white"/></clipPath></defs></svg>
+    </a>
+    <p><strong>Andrew Bergen</strong></p>
+    <p>Web Dev Enthusiast</p>
+  </header>
+  <section id="about">
+    <article style="display:block">
+      <h3>About this page</h3>
+      <p>I've been taking online Web Development courses for a few years now. During that time, much of the focus has been on the JavaScript language and related JavaScript libraries such as React, Node, and D3. During the summer of 2025 I joined a meetup (now dissolved) called <strong>Break Into Tech</strong>. The organizer was a computer science major at McGill. The focus of the meetup was simple: practice solving LeetCode problems to get a job in tech.</p>
+      <p>Although I'm still working in an unrelated field, I love solving these problems.</p>
+      <p>This page contains the LeetCode questions that I've successfully solved. I've done my best to explain my strategies (keep in mind that I'm not an expert, only an enthusiast). Since JavaScript is the language I'm most familiar with, all my solutions are written in JavaScript (I know there are more efficient languages to use).</p>
+    </article>
+  </section>
+
+  <section id="index">
+    <h3>Index</h3>
+    <ul>
+      <li><a href="#q1_twoSum">1. Two Sum</a></li>
+      <li><a href="#q2_addTwoNumbers">2. Add Two Numbers</a></li>
+      <li><a href="#q3_longestSubstringWithoutRepeatingCharacters">3. Longest Substring Without Repeating Characters</a></li>
+      <li><a href="#q4_medianOfTwoSortedArrays">4. Median of Two Sorted Arrays</a></li>
+      <li><a href="#q5_longestPalindromicSubstring">5. Longest Palindromic Substring</a></li>
+    </ul>
+  </section>
+
+  <!-- main section -->
+  <section>
+    <article id="" style="display:block">
+      <h4>1. </h4>
+      <p><a href="#"><button>Next Problem</button></a></p>
+      <p>paragraph</p>
+      <p>paragraph</p>
+      <p><a href="#"><button>Top of Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+    </article>
+    <article id="">
+      <h4>2. </h4>
+      <p><a href="#"><button>Previous Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+      <p>paragraph</p>
+      <p>paragraph</p>
+      <p><a href="#"><button>Top of Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+    </article>
+    <article id="">
+      <h4>2. </h4>
+      <p><a href="#"><button>Previous Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+      <p>paragraph</p>
+      <p>paragraph</p>
+      <p><a href="#"><button>Top of Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+    </article>
+    <article id="">
+      <h4>2. </h4>
+      <p><a href="#"><button>Previous Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+      <p>paragraph</p>
+      <p>paragraph</p>
+      <p><a href="#"><button>Top of Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+    </article>
+    <article id="">
+      <h4>2. </h4>
+      <p><a href="#"><button>Previous Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+      <p>paragraph</p>
+      <p>paragraph</p>
+      <p><a href="#"><button>Top of Problem</button></a><a href="#"><button>Next Problem</button></a></p>
+    </article>
+    <article id="">
+      <h4>2. </h4>
+      <p><a href="#"><button>Previous Problem</button></a></p>
+      <p>paragraph</p>
+      <p>paragraph</p>
+      <p><a href="#"><button>Top of Problem</button></a></p>
+    </article>
+  </section>
+
+  <footer>
+    <figure>
+      <img src="assets/images/StIves.jpg" alt="" style="width: 100%">
+    </figure>
+  </footer>
+
+  <script src="assets\js\lib\prism.js"></script>
+  <script src="assets\js\app.js"></script>
+</body>
+
+</html>
